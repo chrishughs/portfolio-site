@@ -1390,6 +1390,44 @@ figcaption {
   margin-top: 15px;
 }
 
+.project-item-result {
+  margin: -14px 0 28px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 140%;
+}
+
+.project-item-result::before {
+  content: "\2713";
+  margin-right: 10px;
+  color: #27aa34;
+}
+
+.project-item-result.is-up::before {
+  content: "\2191";
+  font-weight: 700;
+}
+
+.project-detail-result {
+  margin: 20px 0 0;
+  color: var(--black);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 140%;
+}
+
+.project-detail-result::before {
+  content: "\2713";
+  margin-right: 10px;
+  color: #27aa34;
+}
+
+.project-detail-result.is-up::before {
+  content: "\2191";
+  font-weight: 700;
+}
+
 .project-detail-role-and-timeline-wrapper {
   width: 38%; /* using inline style of width: 23%; if timeline details removed */
   justify-content: space-between;
@@ -4175,5 +4213,18 @@ figcaption {
   .service-card,
   .process-step {
     padding: 28px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .project-item-result {
+    margin: 0 0 24px;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .project-item-result {
+    margin: 6px 0 24px;
+    font-size: 17px;
   }
 }
