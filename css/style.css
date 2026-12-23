@@ -248,8 +248,8 @@ figcaption {
 
 .wrapper.home-hero {
   align-items: center;
-  padding-top: 70px;
-  padding-bottom: 20px;
+  padding-top: 30px;
+  padding-bottom: 50px;
 }
 
 .wrapper.case-studies-heading {
@@ -2421,6 +2421,8 @@ figcaption {
   .wrapper.home-hero {
     max-width: 600px;
     flex-direction: column;
+    padding-top: 70px;
+    padding-bottom: 20px;
   }
 
   .wrapper.case-studies-heading {
