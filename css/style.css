@@ -4083,6 +4083,11 @@ figcaption {
   color: #27aa34;
 }
 
+.project-slider-result.is-up::before {
+  content: "\2191";
+  font-weight: 700;
+}
+
 @media screen and (max-width: 991px) {
   .services-grid.services-cards {
     grid-row-gap: 24px;
