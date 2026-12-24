@@ -1089,6 +1089,20 @@ figcaption {
   align-items: flex-start;
 }
 
+/* keep a lone testimonial top-aligned like the paired slides */
+.testimonial-slider-desktop .testimonial-container {
+  align-items: flex-start;
+}
+
+.testimonial-slider-desktop .testimonial-content.is-wide {
+  width: 75%;
+}
+
+/* headshot is sized as a % of its column, so scale it back to match the 48% slides */
+.testimonial-slider-desktop .is-wide .testimonial-image-container {
+  width: 9.6%;
+}
+
 .testimonial-slider-mobile {
   display: none;
 }
